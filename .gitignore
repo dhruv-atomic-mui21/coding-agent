@@ -1,0 +1,59 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+
+# Dependencies
+vcpkg_installed/
+_deps/
+
+# Generated files
+compile_commands.json
+CMakeUserPresets.json
+
+# Data and logs
+data/
+logs/
+*.db
+*.log
+
+# Config overrides (keep default.yaml)
+config/local.yaml
+config/*.local.yaml
+
+# Checkpoints
+checkpoints/
+
+# Test artifacts
+Testing/
+coverage/
+*.gcov
+*.gcda
+*.gcno
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
